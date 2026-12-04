@@ -1,7 +1,8 @@
-File last updated: Thursday 03 December 2026, 23:31:41 UTC
+File last updated: Friday 04 December 2026, 11:36:08 UTC
 -------------------------------------------------------------------------
 ML:
 -------------------------------------------------------------------------
+#104 (UL rank: #352) - Waking Torture - https://fnafmml.com/leaderboard/f5b86079-8e39-4049-a6a3-8347e1d42ab7
 #164 (UL rank: #459) - Limbo Semi-Hyper 9/30 - https://fnafmml.com/leaderboard/d3b987e8-b679-4709-a2e6-a501bd79a937
 #165 (UL rank: #460) - Rat and Cat All Challenges OG Laser Pointer - https://fnafmml.com/leaderboard/fb3ab11e-9731-4981-a527-0c3060d02ae7
 #177 (UL rank: #479) - Semi-Hyper 9/30 - https://fnafmml.com/leaderboard/f5ecb7a0-7eb4-4d41-8fc1-ab00938f4e99
@@ -25,7 +26,7 @@ ML:
 UL:
 -------------------------------------------------------------------------
 #491 - 14/22 Mode - https://fnafmml.com/leaderboard/ff1e6a16-7039-48b7-aa37-090cfed6f22c
-#814 - Quest for Elmer (No Power Switch) - https://fnafmml.com/leaderboard/0687fe12-a39d-4f57-854e-f7180719a3dc
+#1024 - 32/20 - https://fnafmml.com/leaderboard/e1f54533-feee-4485-9caa-d9c47d178406
 #1031 - Quest for Elmer - https://fnafmml.com/leaderboard/ef268c39-7768-4e57-9b69-6069dae29f20
 #1035 - Night 5 - https://fnafmml.com/leaderboard/f79bf1b8-98cd-406a-a07c-7c3bea94e848
 #1856 - Investigation - https://fnafmml.com/leaderboard/ff62b0a8-a2b4-4d3d-b7a2-927ae9173758
