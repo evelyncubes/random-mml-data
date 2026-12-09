@@ -1,4 +1,4 @@
-File last updated: Wednesday 09 December 2026, 16:56:20 UTC
+File last updated: Wednesday 09 December 2026, 18:56:18 UTC
 -------------------------------------------------------------------------
 ML:
 -------------------------------------------------------------------------
@@ -34,12 +34,4 @@ UL:
 #1032 - 32/20 - https://fnafmml.com/leaderboard/e1f54533-feee-4485-9caa-d9c47d178406
 #1039 - Quest for Elmer - https://fnafmml.com/leaderboard/ef268c39-7768-4e57-9b69-6069dae29f20
 #1043 - Night 5 - https://fnafmml.com/leaderboard/f79bf1b8-98cd-406a-a07c-7c3bea94e848
-#1515 - Shadow Challenge No Exploits - https://fnafmml.com/leaderboard/d7415c0a-3da8-43a0-95ca-faceee6f6c86
-#1519 - Saturday All Salvages No Flashing Vents - https://fnafmml.com/leaderboard/b7dd352b-6e16-4190-866c-083ebdfd5942
-#1534 - Jeff the Killer (v1.0.1) - https://fnafmml.com/leaderboard/eafe7200-527c-482a-bf1e-039b4f7e3277
-#1536 - Golden Showdown - https://fnafmml.com/leaderboard/f336197e-eab1-4840-85ad-eabae9355cfa
-#1544 - 4/20 - https://fnafmml.com/leaderboard/b1ded2a7-124d-4d1d-9282-4d4b51ca3e2e
-#1549 - Night 6 Deathless - https://fnafmml.com/leaderboard/df5f8a3b-bc77-4a21-b6e4-33c44f8a872f
-#1859 - 3/20 Mode - https://fnafmml.com/leaderboard/c42b7289-9efc-4b75-9e1b-1cbe4cff5466
-#1866 - Investigation - https://fnafmml.com/leaderboard/ff62b0a8-a2b4-4d3d-b7a2-927ae9173758
-#1870 - Meril - https://fnafmml.com/leaderboard/d95a370b-5fd6-46f1-9bec-44153290992a
+#1865 - Investigation (Remastered) - https://fnafmml.com/leaderboard/192e2762-fc0e-4387-8237-edcd2af67605
