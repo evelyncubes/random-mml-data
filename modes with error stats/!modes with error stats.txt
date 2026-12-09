@@ -1,20 +1,22 @@
-File last updated: Wednesday 09 December 2026, 18:56:18 UTC
+File last updated: Wednesday 09 December 2026, 20:56:16 UTC
 -------------------------------------------------------------------------
 ML:
 -------------------------------------------------------------------------
-#166 (UL rank: #463) - Limbo Semi-Hyper 9/30 - https://fnafmml.com/leaderboard/d3b987e8-b679-4709-a2e6-a501bd79a937
-#167 (UL rank: #464) - Rat and Cat All Challenges OG Laser Pointer - https://fnafmml.com/leaderboard/fb3ab11e-9731-4981-a527-0c3060d02ae7
-#182 (UL rank: #486) - Semi-Hyper 9/30 - https://fnafmml.com/leaderboard/f5ecb7a0-7eb4-4d41-8fc1-ab00938f4e99
-#191 (UL rank: #497) - 14/22 Mode - https://fnafmml.com/leaderboard/ff1e6a16-7039-48b7-aa37-090cfed6f22c
-#199 (UL rank: #513) - The Dreamscape All Challenges - https://fnafmml.com/leaderboard/cf74824e-a152-427e-a031-b1723256df57
-#359 (UL rank: #807) - ★All-Stars★ - https://fnafmml.com/leaderboard/bbcf6675-8c6e-49e1-93ba-ac1528cc93c6
-#371 (UL rank: #832) - Calamitosum Finem All Modes - https://fnafmml.com/leaderboard/e8a3c727-968c-4f31-97c2-2ee11f5cded0
-#374 (UL rank: #835) - Это программа "Сдохни или умри" - https://fnafmml.com/leaderboard/ca17dd02-3b05-4cde-81fd-dc01160f3936
-#394 (UL rank: #867) - 40/20 Encore Mode - https://fnafmml.com/leaderboard/c4d3813a-7f9b-444d-88d5-0115a81c468e
-#515 (UL rank: #1032) - 32/20 - https://fnafmml.com/leaderboard/e1f54533-feee-4485-9caa-d9c47d178406
-#520 (UL rank: #1039) - Quest for Elmer - https://fnafmml.com/leaderboard/ef268c39-7768-4e57-9b69-6069dae29f20
-#522 (UL rank: #1043) - Night 5 - https://fnafmml.com/leaderboard/f79bf1b8-98cd-406a-a07c-7c3bea94e848
-#1130 (UL rank: #1825) - Oxygen Room 2/20 Mode - https://fnafmml.com/leaderboard/feafe9ce-7585-4ba5-b6a4-874509695b53
+#165 (UL rank: #463) - Limbo Semi-Hyper 9/30 - https://fnafmml.com/leaderboard/d3b987e8-b679-4709-a2e6-a501bd79a937
+#166 (UL rank: #464) - Rat and Cat All Challenges OG Laser Pointer - https://fnafmml.com/leaderboard/fb3ab11e-9731-4981-a527-0c3060d02ae7
+#181 (UL rank: #486) - Semi-Hyper 9/30 - https://fnafmml.com/leaderboard/f5ecb7a0-7eb4-4d41-8fc1-ab00938f4e99
+#190 (UL rank: #497) - 14/22 Mode - https://fnafmml.com/leaderboard/ff1e6a16-7039-48b7-aa37-090cfed6f22c
+#198 (UL rank: #513) - The Dreamscape All Challenges - https://fnafmml.com/leaderboard/cf74824e-a152-427e-a031-b1723256df57
+#358 (UL rank: #808) - ★All-Stars★ - https://fnafmml.com/leaderboard/bbcf6675-8c6e-49e1-93ba-ac1528cc93c6
+#370 (UL rank: #833) - Calamitosum Finem All Modes - https://fnafmml.com/leaderboard/e8a3c727-968c-4f31-97c2-2ee11f5cded0
+#373 (UL rank: #836) - Это программа "Сдохни или умри" - https://fnafmml.com/leaderboard/ca17dd02-3b05-4cde-81fd-dc01160f3936
+#393 (UL rank: #868) - 40/20 Encore Mode - https://fnafmml.com/leaderboard/c4d3813a-7f9b-444d-88d5-0115a81c468e
+#514 (UL rank: #1033) - 32/20 - https://fnafmml.com/leaderboard/e1f54533-feee-4485-9caa-d9c47d178406
+#519 (UL rank: #1040) - Quest for Elmer - https://fnafmml.com/leaderboard/ef268c39-7768-4e57-9b69-6069dae29f20
+#521 (UL rank: #1044) - Night 5 - https://fnafmml.com/leaderboard/f79bf1b8-98cd-406a-a07c-7c3bea94e848
+#1107 (UL rank: #1795) - 6/20 Mode - https://fnafmml.com/leaderboard/c67e8c04-3fe8-4ed1-bfab-3f5c1973ac57
+#1129 (UL rank: #1826) - Oxygen Room 2/20 Mode - https://fnafmml.com/leaderboard/feafe9ce-7585-4ba5-b6a4-874509695b53
+#1149 (UL rank: #1860) - 3/20 Mode - https://fnafmml.com/leaderboard/c42b7289-9efc-4b75-9e1b-1cbe4cff5466
 -------------------------------------------------------------------------
 UL:
 -------------------------------------------------------------------------
@@ -24,14 +26,23 @@ UL:
 #376 - Hotel Hell No Scaring Screech - https://fnafmml.com/leaderboard/bacc2684-8b09-4221-a31e-a454c2bf1026
 #388 - Eternally Doomified Television Turmoil - https://fnafmml.com/leaderboard/cf75026d-1430-4250-969f-cc499397b712
 #497 - 14/22 Mode - https://fnafmml.com/leaderboard/ff1e6a16-7039-48b7-aa37-090cfed6f22c
-#807 - ★All-Stars★ - https://fnafmml.com/leaderboard/bbcf6675-8c6e-49e1-93ba-ac1528cc93c6
-#815 - Hasta La Bracken - https://fnafmml.com/leaderboard/ba0b95fb-b482-4bb9-80f0-4979eeba4d3b
-#828 - Coolkid's Crashout - https://fnafmml.com/leaderboard/eadf78e5-7f5b-4cde-8ec4-817851969c3b
-#832 - Calamitosum Finem All Modes - https://fnafmml.com/leaderboard/e8a3c727-968c-4f31-97c2-2ee11f5cded0
-#835 - Это программа "Сдохни или умри" - https://fnafmml.com/leaderboard/ca17dd02-3b05-4cde-81fd-dc01160f3936
-#847 - True Ending - https://fnafmml.com/leaderboard/e0899c89-3cfc-4228-bb4d-cc98bd2b4c61
-#1007 - 100% - https://fnafmml.com/leaderboard/e895057d-2855-45b9-94be-97d2c7e5abd9
-#1032 - 32/20 - https://fnafmml.com/leaderboard/e1f54533-feee-4485-9caa-d9c47d178406
-#1039 - Quest for Elmer - https://fnafmml.com/leaderboard/ef268c39-7768-4e57-9b69-6069dae29f20
-#1043 - Night 5 - https://fnafmml.com/leaderboard/f79bf1b8-98cd-406a-a07c-7c3bea94e848
-#1865 - Investigation (Remastered) - https://fnafmml.com/leaderboard/192e2762-fc0e-4387-8237-edcd2af67605
+#808 - ★All-Stars★ - https://fnafmml.com/leaderboard/bbcf6675-8c6e-49e1-93ba-ac1528cc93c6
+#816 - Hasta La Bracken - https://fnafmml.com/leaderboard/ba0b95fb-b482-4bb9-80f0-4979eeba4d3b
+#829 - Coolkid's Crashout - https://fnafmml.com/leaderboard/eadf78e5-7f5b-4cde-8ec4-817851969c3b
+#833 - Calamitosum Finem All Modes - https://fnafmml.com/leaderboard/e8a3c727-968c-4f31-97c2-2ee11f5cded0
+#836 - Это программа "Сдохни или умри" - https://fnafmml.com/leaderboard/ca17dd02-3b05-4cde-81fd-dc01160f3936
+#848 - True Ending - https://fnafmml.com/leaderboard/e0899c89-3cfc-4228-bb4d-cc98bd2b4c61
+#1008 - 100% - https://fnafmml.com/leaderboard/e895057d-2855-45b9-94be-97d2c7e5abd9
+#1033 - 32/20 - https://fnafmml.com/leaderboard/e1f54533-feee-4485-9caa-d9c47d178406
+#1040 - Quest for Elmer - https://fnafmml.com/leaderboard/ef268c39-7768-4e57-9b69-6069dae29f20
+#1044 - Night 5 - https://fnafmml.com/leaderboard/f79bf1b8-98cd-406a-a07c-7c3bea94e848
+#1501 - MIYUKI'S ADDICTION - https://fnafmml.com/leaderboard/b30cf943-7667-4a25-a1b0-9c9b03956fe5
+#1516 - Shadow Challenge No Exploits - https://fnafmml.com/leaderboard/d7415c0a-3da8-43a0-95ca-faceee6f6c86
+#1520 - Saturday All Salvages No Flashing Vents - https://fnafmml.com/leaderboard/b7dd352b-6e16-4190-866c-083ebdfd5942
+#1535 - Jeff the Killer (v1.0.1) - https://fnafmml.com/leaderboard/eafe7200-527c-482a-bf1e-039b4f7e3277
+#1537 - Golden Showdown - https://fnafmml.com/leaderboard/f336197e-eab1-4840-85ad-eabae9355cfa
+#1545 - 4/20 - https://fnafmml.com/leaderboard/b1ded2a7-124d-4d1d-9282-4d4b51ca3e2e
+#1550 - Night 6 Deathless - https://fnafmml.com/leaderboard/df5f8a3b-bc77-4a21-b6e4-33c44f8a872f
+#1860 - 3/20 Mode - https://fnafmml.com/leaderboard/c42b7289-9efc-4b75-9e1b-1cbe4cff5466
+#1867 - Investigation - https://fnafmml.com/leaderboard/ff62b0a8-a2b4-4d3d-b7a2-927ae9173758
+#1871 - Meril - https://fnafmml.com/leaderboard/d95a370b-5fd6-46f1-9bec-44153290992a
