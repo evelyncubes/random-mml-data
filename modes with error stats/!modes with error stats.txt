@@ -1,4 +1,4 @@
-File last updated: Thursday 10 December 2026, 13:23:46 UTC
+File last updated: Thursday 10 December 2026, 15:23:19 UTC
 -------------------------------------------------------------------------
 ML:
 -------------------------------------------------------------------------
@@ -29,6 +29,3 @@ UL:
 #1049 - Night 5 - https://fnafmml.com/leaderboard/f79bf1b8-98cd-406a-a07c-7c3bea94e848
 #1540 - Jeff the Killer (v1.0.1) - https://fnafmml.com/leaderboard/eafe7200-527c-482a-bf1e-039b4f7e3277
 #1542 - Golden Showdown - https://fnafmml.com/leaderboard/f336197e-eab1-4840-85ad-eabae9355cfa
-#1865 - 3/20 Mode - https://fnafmml.com/leaderboard/c42b7289-9efc-4b75-9e1b-1cbe4cff5466
-#1872 - Investigation - https://fnafmml.com/leaderboard/ff62b0a8-a2b4-4d3d-b7a2-927ae9173758
-#1876 - Meril - https://fnafmml.com/leaderboard/d95a370b-5fd6-46f1-9bec-44153290992a
