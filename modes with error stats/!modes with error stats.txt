@@ -1,4 +1,4 @@
-File last updated: Friday 11 December 2026, 22:19:22 UTC
+File last updated: Saturday 12 December 2026, 00:19:25 UTC
 -------------------------------------------------------------------------
 ML:
 -------------------------------------------------------------------------
@@ -21,6 +21,7 @@ ML:
 UL:
 -------------------------------------------------------------------------
 #358 - Waking Torture - https://fnafmml.com/leaderboard/f5b86079-8e39-4049-a6a3-8347e1d42ab7
+#364 - Edge of Sanity Discovery Night - https://fnafmml.com/leaderboard/c94e255c-b737-4eeb-af56-4ae7639c6c77
 #391 - Eternally Doomified Television Turmoil - https://fnafmml.com/leaderboard/cf75026d-1430-4250-969f-cc499397b712
 #500 - 14/22 Mode - https://fnafmml.com/leaderboard/ff1e6a16-7039-48b7-aa37-090cfed6f22c
 #813 - ★All-Stars★ - https://fnafmml.com/leaderboard/bbcf6675-8c6e-49e1-93ba-ac1528cc93c6
