@@ -1,4 +1,4 @@
-File last updated: Saturday 12 December 2026, 00:17:52 UTC
+File last updated: Saturday 12 December 2026, 11:36:50 UTC
 Total modes that are missing either tags or RNG or both: 190
 -------------------------------------------------------------------------
 Total untagged modes with an RNG rating: 41
