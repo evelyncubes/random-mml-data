@@ -1,10 +1,9 @@
-File last updated: Sunday 13 December 2026, 21:56:37 UTC
+File last updated: Sunday 13 December 2026, 23:56:37 UTC
 -------------------------------------------------------------------------
 ML:
 -------------------------------------------------------------------------
-#102 (UL rank: #346) - the max mode with hard mode (no power switch) - https://fnafmml.com/leaderboard/cb99abbd-08da-473a-9f56-7a62d4f767cc
-#103 (UL rank: #347) - Rock Bottom - https://fnafmml.com/leaderboard/80d76e5f-1a89-4341-9925-722d130504b3
-#109 (UL rank: #361) - Axolot's challenge - https://fnafmml.com/leaderboard/8be50440-842e-4f46-9a2e-c9c08befe1c6
+#108 (UL rank: #360) - Waking Torture - https://fnafmml.com/leaderboard/f5b86079-8e39-4049-a6a3-8347e1d42ab7
+#127 (UL rank: #393) - Eternally Doomified Television Turmoil - https://fnafmml.com/leaderboard/cf75026d-1430-4250-969f-cc499397b712
 #167 (UL rank: #468) - Limbo Semi-Hyper 9/30 - https://fnafmml.com/leaderboard/d3b987e8-b679-4709-a2e6-a501bd79a937
 #168 (UL rank: #469) - Rat and Cat All Challenges OG Laser Pointer - https://fnafmml.com/leaderboard/fb3ab11e-9731-4981-a527-0c3060d02ae7
 #183 (UL rank: #491) - Semi-Hyper 9/30 - https://fnafmml.com/leaderboard/f5ecb7a0-7eb4-4d41-8fc1-ab00938f4e99
