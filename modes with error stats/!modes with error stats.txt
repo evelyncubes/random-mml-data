@@ -1,4 +1,4 @@
-File last updated: Monday 14 December 2026, 19:08:08 UTC
+File last updated: Monday 14 December 2026, 21:08:05 UTC
 -------------------------------------------------------------------------
 ML:
 -------------------------------------------------------------------------
@@ -14,7 +14,7 @@ ML:
 #519 (UL rank: #1041) - 32/20 - https://fnafmml.com/leaderboard/e1f54533-feee-4485-9caa-d9c47d178406
 #524 (UL rank: #1048) - Quest for Elmer - https://fnafmml.com/leaderboard/ef268c39-7768-4e57-9b69-6069dae29f20
 #526 (UL rank: #1052) - Night 5 - https://fnafmml.com/leaderboard/f79bf1b8-98cd-406a-a07c-7c3bea94e848
-#1160 (UL rank: #1878) - Investigation - https://fnafmml.com/leaderboard/ff62b0a8-a2b4-4d3d-b7a2-927ae9173758
+#1160 (UL rank: #1877) - Investigation - https://fnafmml.com/leaderboard/ff62b0a8-a2b4-4d3d-b7a2-927ae9173758
 -------------------------------------------------------------------------
 UL:
 -------------------------------------------------------------------------
@@ -29,4 +29,6 @@ UL:
 #1022 - New-Fangled Nonsense - https://fnafmml.com/leaderboard/a87727da-b7ac-46b3-9947-29353afd609b
 #1041 - 32/20 - https://fnafmml.com/leaderboard/e1f54533-feee-4485-9caa-d9c47d178406
 #1048 - Quest for Elmer - https://fnafmml.com/leaderboard/ef268c39-7768-4e57-9b69-6069dae29f20
-#1547 - Golden Showdown - https://fnafmml.com/leaderboard/f336197e-eab1-4840-85ad-eabae9355cfa
+#1526 - Shadow Challenge No Exploits - https://fnafmml.com/leaderboard/d7415c0a-3da8-43a0-95ca-faceee6f6c86
+#1544 - Jeff the Killer (v1.0.1) - https://fnafmml.com/leaderboard/eafe7200-527c-482a-bf1e-039b4f7e3277
+#1546 - Golden Showdown - https://fnafmml.com/leaderboard/f336197e-eab1-4840-85ad-eabae9355cfa
