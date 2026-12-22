@@ -1,4 +1,4 @@
-File last updated: Tuesday 22 December 2026, 13:07:58 UTC
+File last updated: Tuesday 22 December 2026, 15:07:57 UTC
 -------------------------------------------------------------------------
 ML:
 -------------------------------------------------------------------------
@@ -15,8 +15,6 @@ ML:
 #395 (UL rank: #882) - 40/20 Encore Mode - https://fnafmml.com/leaderboard/c4d3813a-7f9b-444d-88d5-0115a81c468e
 #528 (UL rank: #1061) - Quest for Elmer - https://fnafmml.com/leaderboard/ef268c39-7768-4e57-9b69-6069dae29f20
 #924 (UL rank: #1566) - Golden Showdown - https://fnafmml.com/leaderboard/f336197e-eab1-4840-85ad-eabae9355cfa
-#1168 (UL rank: #1892) - 3/20 Mode - https://fnafmml.com/leaderboard/c42b7289-9efc-4b75-9e1b-1cbe4cff5466
-#1172 (UL rank: #1899) - Investigation - https://fnafmml.com/leaderboard/ff62b0a8-a2b4-4d3d-b7a2-927ae9173758
 -------------------------------------------------------------------------
 UL:
 -------------------------------------------------------------------------
