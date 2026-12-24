@@ -1,28 +1,18 @@
-File last updated: Thursday 24 December 2026, 16:14:31 UTC
+File last updated: Thursday 24 December 2026, 18:14:32 UTC
 -------------------------------------------------------------------------
 ML:
 -------------------------------------------------------------------------
-#105 (UL rank: #364) - Waking Torture - https://fnafmml.com/leaderboard/f5b86079-8e39-4049-a6a3-8347e1d42ab7
-#111 (UL rank: #371) - Edge of Sanity Discovery Night - https://fnafmml.com/leaderboard/c94e255c-b737-4eeb-af56-4ae7639c6c77
-#114 (UL rank: #382) - Infernal Indigo - https://fnafmml.com/leaderboard/c0a7ed33-25fe-484b-b558-67c397573cb5
-#125 (UL rank: #398) - Eternally Doomified Television Turmoil - https://fnafmml.com/leaderboard/cf75026d-1430-4250-969f-cc499397b712
-#165 (UL rank: #473) - Limbo Semi-Hyper 9/30 - https://fnafmml.com/leaderboard/d3b987e8-b679-4709-a2e6-a501bd79a937
-#166 (UL rank: #474) - Rat and Cat All Challenges OG Laser Pointer - https://fnafmml.com/leaderboard/fb3ab11e-9731-4981-a527-0c3060d02ae7
-#180 (UL rank: #497) - Semi-Hyper 9/30 - https://fnafmml.com/leaderboard/f5ecb7a0-7eb4-4d41-8fc1-ab00938f4e99
+#106 (UL rank: #365) - Axolot's challenge - https://fnafmml.com/leaderboard/8be50440-842e-4f46-9a2e-c9c08befe1c6
+#164 (UL rank: #469) - My Challenge For Me (Nuke Ending) - https://fnafmml.com/leaderboard/75d7313a-7193-422e-9f41-372b8de25cbd
 #182 (UL rank: #499) - 360% Random Party - https://fnafmml.com/leaderboard/f3be1fdc-bfd6-4925-b8a5-4824346f8a66
-#191 (UL rank: #510) - 14/22 Mode - https://fnafmml.com/leaderboard/ff1e6a16-7039-48b7-aa37-090cfed6f22c
-#199 (UL rank: #526) - The Dreamscape All Challenges - https://fnafmml.com/leaderboard/cf74824e-a152-427e-a031-b1723256df57
 #360 (UL rank: #822) - ★All-Stars★ - https://fnafmml.com/leaderboard/bbcf6675-8c6e-49e1-93ba-ac1528cc93c6
 #372 (UL rank: #847) - Calamitosum Finem All Modes - https://fnafmml.com/leaderboard/e8a3c727-968c-4f31-97c2-2ee11f5cded0
 #375 (UL rank: #850) - Это программа "Сдохни или умри" - https://fnafmml.com/leaderboard/ca17dd02-3b05-4cde-81fd-dc01160f3936
 #395 (UL rank: #882) - 40/20 Encore Mode - https://fnafmml.com/leaderboard/c4d3813a-7f9b-444d-88d5-0115a81c468e
-#503 (UL rank: #1028) - 100% - https://fnafmml.com/leaderboard/e895057d-2855-45b9-94be-97d2c7e5abd9
-#523 (UL rank: #1054) - 32/20 - https://fnafmml.com/leaderboard/e1f54533-feee-4485-9caa-d9c47d178406
-#529 (UL rank: #1062) - Quest for Elmer - https://fnafmml.com/leaderboard/ef268c39-7768-4e57-9b69-6069dae29f20
-#531 (UL rank: #1066) - Night 5 - https://fnafmml.com/leaderboard/f79bf1b8-98cd-406a-a07c-7c3bea94e848
-#924 (UL rank: #1565) - Golden Showdown - https://fnafmml.com/leaderboard/f336197e-eab1-4840-85ad-eabae9355cfa
-#1171 (UL rank: #1894) - 3/20 Mode - https://fnafmml.com/leaderboard/c42b7289-9efc-4b75-9e1b-1cbe4cff5466
-#1175 (UL rank: #1901) - Investigation - https://fnafmml.com/leaderboard/ff62b0a8-a2b4-4d3d-b7a2-927ae9173758
+#925 (UL rank: #1566) - Golden Showdown - https://fnafmml.com/leaderboard/f336197e-eab1-4840-85ad-eabae9355cfa
+#1150 (UL rank: #1859) - Oxygen Room 2/20 Mode - https://fnafmml.com/leaderboard/feafe9ce-7585-4ba5-b6a4-874509695b53
+#1172 (UL rank: #1895) - 3/20 Mode - https://fnafmml.com/leaderboard/c42b7289-9efc-4b75-9e1b-1cbe4cff5466
+#1176 (UL rank: #1902) - Investigation - https://fnafmml.com/leaderboard/ff62b0a8-a2b4-4d3d-b7a2-927ae9173758
 -------------------------------------------------------------------------
 UL:
 -------------------------------------------------------------------------
@@ -35,4 +25,4 @@ UL:
 #1062 - Quest for Elmer - https://fnafmml.com/leaderboard/ef268c39-7768-4e57-9b69-6069dae29f20
 #1066 - Night 5 - https://fnafmml.com/leaderboard/f79bf1b8-98cd-406a-a07c-7c3bea94e848
 #1092 - Difficult Mode - https://fnafmml.com/leaderboard/eba3ae03-ad89-4054-9ad7-66df341c5764
-#1519 - Reverse All-Out Theater - https://fnafmml.com/leaderboard/f4af68cb-d3b0-4ab4-88e6-42e8101e8e5c
+#1902 - Investigation - https://fnafmml.com/leaderboard/ff62b0a8-a2b4-4d3d-b7a2-927ae9173758
