@@ -1,14 +1,10 @@
-File last updated: Friday 25 December 2026, 13:35:10 UTC
+File last updated: Friday 25 December 2026, 15:04:45 UTC
 -------------------------------------------------------------------------
 ML:
 -------------------------------------------------------------------------
 #106 (UL rank: #365) - Axolot's challenge - https://fnafmml.com/leaderboard/8be50440-842e-4f46-9a2e-c9c08befe1c6
-#165 (UL rank: #473) - Limbo Semi-Hyper 9/30 - https://fnafmml.com/leaderboard/d3b987e8-b679-4709-a2e6-a501bd79a937
-#166 (UL rank: #474) - Rat and Cat All Challenges OG Laser Pointer - https://fnafmml.com/leaderboard/fb3ab11e-9731-4981-a527-0c3060d02ae7
-#180 (UL rank: #497) - Semi-Hyper 9/30 - https://fnafmml.com/leaderboard/f5ecb7a0-7eb4-4d41-8fc1-ab00938f4e99
+#164 (UL rank: #469) - My Challenge For Me (Nuke Ending) - https://fnafmml.com/leaderboard/75d7313a-7193-422e-9f41-372b8de25cbd
 #182 (UL rank: #499) - 360% Random Party - https://fnafmml.com/leaderboard/f3be1fdc-bfd6-4925-b8a5-4824346f8a66
-#191 (UL rank: #510) - 14/22 Mode - https://fnafmml.com/leaderboard/ff1e6a16-7039-48b7-aa37-090cfed6f22c
-#199 (UL rank: #526) - The Dreamscape All Challenges - https://fnafmml.com/leaderboard/cf74824e-a152-427e-a031-b1723256df57
 #360 (UL rank: #822) - ★All-Stars★ - https://fnafmml.com/leaderboard/bbcf6675-8c6e-49e1-93ba-ac1528cc93c6
 #372 (UL rank: #848) - Calamitosum Finem All Modes - https://fnafmml.com/leaderboard/e8a3c727-968c-4f31-97c2-2ee11f5cded0
 #375 (UL rank: #851) - Это программа "Сдохни или умри" - https://fnafmml.com/leaderboard/ca17dd02-3b05-4cde-81fd-dc01160f3936
@@ -17,12 +13,18 @@ ML:
 #523 (UL rank: #1055) - 32/20 - https://fnafmml.com/leaderboard/e1f54533-feee-4485-9caa-d9c47d178406
 #529 (UL rank: #1063) - Quest for Elmer - https://fnafmml.com/leaderboard/ef268c39-7768-4e57-9b69-6069dae29f20
 #531 (UL rank: #1067) - Night 5 - https://fnafmml.com/leaderboard/f79bf1b8-98cd-406a-a07c-7c3bea94e848
-#925 (UL rank: #1567) - Golden Showdown - https://fnafmml.com/leaderboard/f336197e-eab1-4840-85ad-eabae9355cfa
+#1150 (UL rank: #1860) - Oxygen Room 2/20 Mode - https://fnafmml.com/leaderboard/feafe9ce-7585-4ba5-b6a4-874509695b53
 -------------------------------------------------------------------------
 UL:
 -------------------------------------------------------------------------
-#836 - Quest for Elmer (No Power Switch) - https://fnafmml.com/leaderboard/0687fe12-a39d-4f57-854e-f7180719a3dc
+#351 - Rock Bottom - https://fnafmml.com/leaderboard/80d76e5f-1a89-4341-9925-722d130504b3
+#365 - Axolot's challenge - https://fnafmml.com/leaderboard/8be50440-842e-4f46-9a2e-c9c08befe1c6
+#822 - ★All-Stars★ - https://fnafmml.com/leaderboard/bbcf6675-8c6e-49e1-93ba-ac1528cc93c6
+#830 - Hasta La Bracken - https://fnafmml.com/leaderboard/ba0b95fb-b482-4bb9-80f0-4979eeba4d3b
+#844 - Coolkid's Crashout - https://fnafmml.com/leaderboard/eadf78e5-7f5b-4cde-8ec4-817851969c3b
+#848 - Calamitosum Finem All Modes - https://fnafmml.com/leaderboard/e8a3c727-968c-4f31-97c2-2ee11f5cded0
 #1055 - 32/20 - https://fnafmml.com/leaderboard/e1f54533-feee-4485-9caa-d9c47d178406
 #1063 - Quest for Elmer - https://fnafmml.com/leaderboard/ef268c39-7768-4e57-9b69-6069dae29f20
 #1067 - Night 5 - https://fnafmml.com/leaderboard/f79bf1b8-98cd-406a-a07c-7c3bea94e848
 #1093 - Difficult Mode - https://fnafmml.com/leaderboard/eba3ae03-ad89-4054-9ad7-66df341c5764
+#1903 - Investigation - https://fnafmml.com/leaderboard/ff62b0a8-a2b4-4d3d-b7a2-927ae9173758
