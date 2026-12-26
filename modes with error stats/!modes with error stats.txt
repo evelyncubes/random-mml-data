@@ -1,4 +1,4 @@
-File last updated: Saturday 26 December 2026, 15:44:42 UTC
+File last updated: Saturday 26 December 2026, 17:44:42 UTC
 -------------------------------------------------------------------------
 ML:
 -------------------------------------------------------------------------
@@ -6,16 +6,9 @@ ML:
 #112 (UL rank: #373) - Edge of Sanity Discovery Night - https://fnafmml.com/leaderboard/c94e255c-b737-4eeb-af56-4ae7639c6c77
 #115 (UL rank: #384) - Infernal Indigo - https://fnafmml.com/leaderboard/c0a7ed33-25fe-484b-b558-67c397573cb5
 #126 (UL rank: #400) - Eternally Doomified Television Turmoil - https://fnafmml.com/leaderboard/cf75026d-1430-4250-969f-cc499397b712
-#166 (UL rank: #475) - Limbo Semi-Hyper 9/30 - https://fnafmml.com/leaderboard/d3b987e8-b679-4709-a2e6-a501bd79a937
-#167 (UL rank: #476) - Rat and Cat All Challenges OG Laser Pointer - https://fnafmml.com/leaderboard/fb3ab11e-9731-4981-a527-0c3060d02ae7
-#181 (UL rank: #500) - Semi-Hyper 9/30 - https://fnafmml.com/leaderboard/f5ecb7a0-7eb4-4d41-8fc1-ab00938f4e99
+#165 (UL rank: #471) - My Challenge For Me (Nuke Ending) - https://fnafmml.com/leaderboard/75d7313a-7193-422e-9f41-372b8de25cbd
 #183 (UL rank: #502) - 360% Random Party - https://fnafmml.com/leaderboard/f3be1fdc-bfd6-4925-b8a5-4824346f8a66
-#192 (UL rank: #513) - 14/22 Mode - https://fnafmml.com/leaderboard/ff1e6a16-7039-48b7-aa37-090cfed6f22c
-#200 (UL rank: #529) - The Dreamscape All Challenges - https://fnafmml.com/leaderboard/cf74824e-a152-427e-a031-b1723256df57
-#362 (UL rank: #826) - ★All-Stars★ - https://fnafmml.com/leaderboard/bbcf6675-8c6e-49e1-93ba-ac1528cc93c6
-#375 (UL rank: #853) - Calamitosum Finem All Modes - https://fnafmml.com/leaderboard/e8a3c727-968c-4f31-97c2-2ee11f5cded0
-#378 (UL rank: #856) - Это программа "Сдохни или умри" - https://fnafmml.com/leaderboard/ca17dd02-3b05-4cde-81fd-dc01160f3936
-#398 (UL rank: #888) - 40/20 Encore Mode - https://fnafmml.com/leaderboard/c4d3813a-7f9b-444d-88d5-0115a81c468e
+#368 (UL rank: #840) - Quest for Elmer (No Power Switch) - https://fnafmml.com/leaderboard/0687fe12-a39d-4f57-854e-f7180719a3dc
 #506 (UL rank: #1034) - 100% - https://fnafmml.com/leaderboard/e895057d-2855-45b9-94be-97d2c7e5abd9
 #526 (UL rank: #1060) - 32/20 - https://fnafmml.com/leaderboard/e1f54533-feee-4485-9caa-d9c47d178406
 #532 (UL rank: #1068) - Quest for Elmer - https://fnafmml.com/leaderboard/ef268c39-7768-4e57-9b69-6069dae29f20
