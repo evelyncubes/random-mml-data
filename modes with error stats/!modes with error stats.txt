@@ -1,4 +1,4 @@
-File last updated: Sunday 27 December 2026, 18:15:35 UTC
+File last updated: Sunday 27 December 2026, 20:15:34 UTC
 -------------------------------------------------------------------------
 ML:
 -------------------------------------------------------------------------
@@ -27,10 +27,6 @@ ML:
 -------------------------------------------------------------------------
 UL:
 -------------------------------------------------------------------------
-#1061 - 32/20 - https://fnafmml.com/leaderboard/e1f54533-feee-4485-9caa-d9c47d178406
-#1069 - Quest for Elmer - https://fnafmml.com/leaderboard/ef268c39-7768-4e57-9b69-6069dae29f20
-#1073 - Night 5 - https://fnafmml.com/leaderboard/f79bf1b8-98cd-406a-a07c-7c3bea94e848
-#1099 - Difficult Mode - https://fnafmml.com/leaderboard/eba3ae03-ad89-4054-9ad7-66df341c5764
 #1902 - 3/20 Mode - https://fnafmml.com/leaderboard/c42b7289-9efc-4b75-9e1b-1cbe4cff5466
 #1909 - Investigation - https://fnafmml.com/leaderboard/ff62b0a8-a2b4-4d3d-b7a2-927ae9173758
 #1913 - Meril - https://fnafmml.com/leaderboard/d95a370b-5fd6-46f1-9bec-44153290992a
